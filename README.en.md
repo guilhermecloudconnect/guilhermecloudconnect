@@ -5,6 +5,8 @@
 <img src="assets/hero-en.svg" width="100%" alt="Guilherme Bezerra — web development and digital products. Deep blue and cyan visual identity." />
 
 <a href="https://www.linkedin.com/in/guilherme-bezerra-2285a2453/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
+<br />
+<img alt="GitHub profile views" src="https://komarev.com/ghpvc/?username=guilhermecloudconnect&amp;label=VIEWS&amp;color=226EA4&amp;style=flat-square" /> <a href="https://github.com/guilhermecloudconnect?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/guilhermecloudconnect?style=flat-square&amp;label=FOLLOWERS&amp;labelColor=101A2B&amp;color=226EA4&amp;logo=github&amp;logoColor=white" /></a> <a href="https://github.com/guilhermecloudconnect?tab=repositories"><img alt="GitHub repository stars" src="https://img.shields.io/github/stars/guilhermecloudconnect?style=flat-square&amp;label=STARS&amp;labelColor=101A2B&amp;color=226EA4" /></a>
 
 </div>
 
@@ -23,11 +25,9 @@ I'm working to grow as a software engineer and build digital products of my own.
 <strong>Interfaces</strong><br />
 <img alt="React" src="https://img.shields.io/badge/React-101A2B?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" /> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-101A2B?style=flat-square&amp;logo=nextdotjs&amp;logoColor=FFFFFF" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-101A2B?style=flat-square&amp;logo=typescript&amp;logoColor=3178C6" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-101A2B?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E" /> <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-101A2B?style=flat-square&amp;logo=tailwindcss&amp;logoColor=06B6D4" /><br /><br />
 <strong>Backend and data</strong><br />
-<img alt="Supabase" src="https://img.shields.io/badge/Supabase-101A2B?style=flat-square&amp;logo=supabase&amp;logoColor=3ECF8E" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-101A2B?style=flat-square&amp;logo=postgresql&amp;logoColor=4169E1" /> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-101A2B?style=flat-square&amp;logo=nodedotjs&amp;logoColor=5FA04E" /> <img alt="Prisma" src="https://img.shields.io/badge/Prisma-101A2B?style=flat-square&amp;logo=prisma&amp;logoColor=FFFFFF" /><br /><br />
+<img alt="Supabase" src="https://img.shields.io/badge/Supabase-101A2B?style=flat-square&amp;logo=supabase&amp;logoColor=3ECF8E" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-101A2B?style=flat-square&amp;logo=postgresql&amp;logoColor=4169E1" /> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-101A2B?style=flat-square&amp;logo=nodedotjs&amp;logoColor=5FA04E" /><br /><br />
 <strong>Delivery and version control</strong><br />
 <img alt="Git" src="https://img.shields.io/badge/Git-101A2B?style=flat-square&amp;logo=git&amp;logoColor=F05032" /> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-101A2B?style=flat-square&amp;logo=github&amp;logoColor=FFFFFF" /> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-101A2B?style=flat-square&amp;logo=vercel&amp;logoColor=FFFFFF" /><br /><br />
-<strong>Automation and creation</strong><br />
-<img alt="Arduino" src="https://img.shields.io/badge/Arduino-101A2B?style=flat-square&amp;logo=arduino&amp;logoColor=00878F" /> <img alt="Remotion" src="https://img.shields.io/badge/Remotion-101A2B?style=flat-square&amp;logo=remotion&amp;logoColor=FFFFFF" /><br /><br />
 </div>
 
 ## AI in my workflow

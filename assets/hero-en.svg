@@ -6,7 +6,25 @@
  <linearGradient id="edge" x2="1"><stop stop-color="#1978EF"/><stop offset="1" stop-color="#4DE2E8"/></linearGradient>
  <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#52B9DE" opacity=".14"/></pattern>
  <clipPath id="clip"><rect width="1200" height="322" rx="16"/></clipPath>
+ <clipPath id="type-0"><rect class="typing-0" x="751" y="85" width="174.6" height="24" /></clipPath><clipPath id="type-1"><rect class="typing-1" x="751" y="113" width="242.5" height="24" /></clipPath><clipPath id="type-2"><rect class="typing-2" x="751" y="145" width="155.2" height="24" /></clipPath><clipPath id="type-3"><rect class="typing-3" x="751" y="173" width="194.0" height="24" /></clipPath><clipPath id="type-4"><rect class="typing-4" x="751" y="205" width="155.2" height="24" /></clipPath><clipPath id="type-5"><rect class="typing-5" x="751" y="233" width="320.1" height="24" /></clipPath>
 </defs>
+<style><![CDATA[
+@media (prefers-reduced-motion: no-preference) {
+.typing-0 { animation: type-0 14s steps(16, end) infinite; }
+@keyframes type-0 { 0%, 1% { width: 0; } 13%, 100% { width: 174.6px; } }
+.typing-1 { animation: type-1 14s steps(23, end) infinite; }
+@keyframes type-1 { 0%, 15% { width: 0; } 26%, 100% { width: 242.5px; } }
+.typing-2 { animation: type-2 14s steps(14, end) infinite; }
+@keyframes type-2 { 0%, 29% { width: 0; } 40%, 100% { width: 155.2px; } }
+.typing-3 { animation: type-3 14s steps(18, end) infinite; }
+@keyframes type-3 { 0%, 43% { width: 0; } 54%, 100% { width: 194.0px; } }
+.typing-4 { animation: type-4 14s steps(14, end) infinite; }
+@keyframes type-4 { 0%, 57% { width: 0; } 68%, 100% { width: 155.2px; } }
+.typing-5 { animation: type-5 14s steps(31, end) infinite; }
+@keyframes type-5 { 0%, 71% { width: 0; } 82%, 100% { width: 320.1px; } }
+
+}
+]]></style>
 <g clip-path="url(#clip)">
  <rect width="1200" height="322" fill="url(#bg)"/>
  <rect width="1200" height="322" fill="url(#dots)"/>
@@ -22,7 +40,7 @@
  <path d="M723 40A11 11 0 0 1 734 29H1140A11 11 0 0 1 1151 40V70H723Z" fill="#15314D"/>
  <circle cx="744" cy="50" r="5" fill="#1879FF"/><circle cx="761" cy="50" r="5" fill="#35B7E4"/><circle cx="778" cy="50" r="5" fill="#57E6E8"/>
  <text x="801" y="55" font-family="Consolas,Menlo,monospace" font-size="13" fill="#A9C8DA">guilherme@cloudconnect: ~</text>
- <text x="751" y="104" font-family="Consolas,Menlo,monospace" font-size="16" fill="#4FCAE7">$ work --company</text><text x="751" y="132" font-family="Consolas,Menlo,monospace" font-size="16" fill="#ECF7FF">Founder · Cloud Connect</text><text x="751" y="164" font-family="Consolas,Menlo,monospace" font-size="16" fill="#4FCAE7">$ work --scope</text><text x="751" y="192" font-family="Consolas,Menlo,monospace" font-size="16" fill="#ECF7FF">Frontend + backend</text><text x="751" y="224" font-family="Consolas,Menlo,monospace" font-size="16" fill="#4FCAE7">$ next --focus</text><text x="751" y="252" font-family="Consolas,Menlo,monospace" font-size="16" fill="#ECF7FF">Software engineering · products</text>
+ <text x="751" y="104" clip-path="url(#type-0)" font-family="Consolas,Menlo,monospace" font-size="16" fill="#4FCAE7">$ work --company</text><text x="751" y="132" clip-path="url(#type-1)" font-family="Consolas,Menlo,monospace" font-size="16" fill="#ECF7FF">Founder · Cloud Connect</text><text x="751" y="164" clip-path="url(#type-2)" font-family="Consolas,Menlo,monospace" font-size="16" fill="#4FCAE7">$ work --scope</text><text x="751" y="192" clip-path="url(#type-3)" font-family="Consolas,Menlo,monospace" font-size="16" fill="#ECF7FF">Frontend + backend</text><text x="751" y="224" clip-path="url(#type-4)" font-family="Consolas,Menlo,monospace" font-size="16" fill="#4FCAE7">$ next --focus</text><text x="751" y="252" clip-path="url(#type-5)" font-family="Consolas,Menlo,monospace" font-size="16" fill="#ECF7FF">Software engineering · products</text>
  <path d="M726 279H1150" stroke="url(#edge)" stroke-width="2"/>
  <text x="1137" y="301" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="1.5" fill="#8EB9CF">IMAGINE  /  BUILD  /  PUBLISH</text>
 </g>

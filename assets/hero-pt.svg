@@ -1,32 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
-<title id="title">Guilherme Bezerra — DESENVOLVIMENTO WEB  /  CLOUD CONNECT</title>
-<desc id="desc">Original terminal-style introduction in deep blue, electric blue and cyan.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="322" viewBox="0 0 1200 322" role="img" aria-labelledby="title desc">
+<title id="title">Guilherme Bezerra — Cloud Connect</title>
+<desc id="desc">A dark blue developer portfolio banner with Guilherme Bezerra's name, web specialties, and an original terminal panel.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050910"/><stop offset="1" stop-color="#0C2038"/></linearGradient>
- <linearGradient id="accent" x2="1"><stop stop-color="#1879FF"/><stop offset="1" stop-color="#35E6EB"/></linearGradient>
- <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#64B9E8" stroke-opacity=".07"/></pattern>
- <clipPath id="shape"><rect width="1200" height="430" rx="18"/></clipPath>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070C16"/><stop offset=".65" stop-color="#0D2035"/><stop offset="1" stop-color="#102B46"/></linearGradient>
+ <linearGradient id="edge" x2="1"><stop stop-color="#1978EF"/><stop offset="1" stop-color="#4DE2E8"/></linearGradient>
+ <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#52B9DE" opacity=".14"/></pattern>
+ <clipPath id="clip"><rect width="1200" height="322" rx="16"/></clipPath>
 </defs>
-<g clip-path="url(#shape)">
- <rect width="1200" height="430" fill="url(#bg)"/>
- <rect width="1200" height="430" fill="url(#grid)"/>
- <path d="M0 0H1200V430H0Z" fill="none" stroke="#214F78" stroke-width="2"/>
- <path d="M29 30H1171V400H29Z" fill="#071321" fill-opacity=".82" stroke="#26618D" stroke-width="1.5"/>
- <path d="M29 30H1171V79H29Z" fill="#102945"/>
- <circle cx="57" cy="54" r="6" fill="#3688FF"/><circle cx="78" cy="54" r="6" fill="#35BEEA"/><circle cx="99" cy="54" r="6" fill="#4DE5E9"/>
- <text x="130" y="60" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="2" fill="#8FBEDA">guilherme / profile</text>
- <path d="M870 102H1119V348H870Z" fill="none" stroke="#21557E"/>
- <path d="M870 102L995 31M870 348L1119 204M1119 348L870 204" fill="none" stroke="#1979CE" stroke-opacity=".25"/>
- <path d="M890 120H1099M890 328H1099" stroke="url(#accent)" stroke-width="3"/>
- <text x="915" y="252" font-family="Arial,Helvetica,sans-serif" font-size="101" font-weight="700" letter-spacing="-11" fill="#DDF6FF">GB</text>
- <circle cx="1119" cy="102" r="7" fill="#3BE8ED"/>
- <text x="66" y="119" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#60CBEA">DESENVOLVIMENTO WEB  /  CLOUD CONNECT</text>
- <text x="66" y="169" font-family="Arial,Helvetica,sans-serif" font-size="37" font-weight="700" fill="#F2F8FF">Olá, eu sou Guilherme Bezerra.</text>
- <text x="67" y="222" font-family="Consolas,Menlo,monospace" font-size="19" fill="#40D6E9">$ perfil --atuação</text>
- <text x="67" y="251" font-family="Consolas,Menlo,monospace" font-size="20" fill="#CEE4F5">Fundador da Cloud Connect · desenvolvedor web</text>
- <text x="67" y="297" font-family="Consolas,Menlo,monospace" font-size="19" fill="#40D6E9">$ projeto --processo</text>
- <text x="67" y="326" font-family="Consolas,Menlo,monospace" font-size="20" fill="#CEE4F5">ideia → design → código → testes → publicação</text>
- <path d="M67 357H790" stroke="url(#accent)" stroke-width="2"/>
- <text x="67" y="382" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#93B5CE">Construindo experiências digitais e produtos próprios.</text>
+<g clip-path="url(#clip)">
+ <rect width="1200" height="322" fill="url(#bg)"/>
+ <rect width="1200" height="322" fill="url(#dots)"/>
+ <path d="M0 0H1200V322H0Z" fill="none" stroke="#245879" stroke-width="2"/>
+ <rect x="48" y="36" width="8" height="8" rx="2" fill="#4DE2E8"/>
+ <text x="71" y="45" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="2.4" font-weight="700" fill="#9BC3DA">GUILHERME  /  CLOUD CONNECT</text>
+ <text x="45" y="136" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700" letter-spacing="-1.8" fill="#F3F9FF">Guilherme Bezerra.</text>
+ <path d="M48 151H641" stroke="url(#edge)" stroke-width="2" opacity=".7"/>
+ <text x="48" y="193" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#B8D5E6">Desenvolvimento web, da ideia à publicação.</text>
+ <rect x="48" y="231" width="115" height="37" rx="7" fill="#12304A" stroke="#265B7B"/><text x="105.5" y="255" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#C9E5F5">Sites</text><rect x="172" y="231" width="170" height="37" rx="7" fill="#12304A" stroke="#265B7B"/><text x="257.0" y="255" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#C9E5F5">Aplicações web</text><rect x="351" y="231" width="145" height="37" rx="7" fill="#12304A" stroke="#265B7B"/><text x="423.5" y="255" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#C9E5F5">E-commerce</text><rect x="505" y="231" width="187" height="37" rx="7" fill="#12304A" stroke="#265B7B"/><text x="598.5" y="255" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#C9E5F5">Produtos digitais</text>
+ <text x="48" y="301" font-family="Consolas,Menlo,monospace" font-size="14" fill="#71B4D2">@guilhermecloudconnect</text>
+ <rect x="723" y="29" width="428" height="249" rx="11" fill="#05101E" stroke="#3A728F" stroke-width="1.5"/>
+ <path d="M723 40A11 11 0 0 1 734 29H1140A11 11 0 0 1 1151 40V70H723Z" fill="#15314D"/>
+ <circle cx="744" cy="50" r="5" fill="#1879FF"/><circle cx="761" cy="50" r="5" fill="#35B7E4"/><circle cx="778" cy="50" r="5" fill="#57E6E8"/>
+ <text x="801" y="55" font-family="Consolas,Menlo,monospace" font-size="13" fill="#A9C8DA">guilherme@cloudconnect: ~</text>
+ <text x="751" y="104" font-family="Consolas,Menlo,monospace" font-size="16" fill="#4FCAE7">$ atuação --empresa</text><text x="751" y="132" font-family="Consolas,Menlo,monospace" font-size="16" fill="#ECF7FF">Fundador · Cloud Connect</text><text x="751" y="164" font-family="Consolas,Menlo,monospace" font-size="16" fill="#4FCAE7">$ trabalho --entrega</text><text x="751" y="192" font-family="Consolas,Menlo,monospace" font-size="16" fill="#ECF7FF">Frontend + backend</text><text x="751" y="224" font-family="Consolas,Menlo,monospace" font-size="16" fill="#4FCAE7">$ caminho --próximo</text><text x="751" y="252" font-family="Consolas,Menlo,monospace" font-size="16" fill="#ECF7FF">Engenharia de software · produtos</text>
+ <path d="M726 279H1150" stroke="url(#edge)" stroke-width="2"/>
+ <text x="1137" y="301" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="1.5" fill="#8EB9CF">CONCEBER  /  CRIAR  /  PUBLICAR</text>
 </g>
 </svg>
